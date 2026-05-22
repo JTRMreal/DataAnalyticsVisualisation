@@ -1,0 +1,16 @@
+{
+  "name": "com.jasonlodge.dataanalyticsvisualisation",
+  "version": "1.0.0",
+  "displayName": "Data Analytics Visualisation",
+  "description": "A Unity developer tool for recording gameplay events, exporting session databases to XML, importing them back into the editor, and visualising the data spatially as a point cloud in the Scene view.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.visualeffectgraph": "17.0.4",
+    "com.unity.shadergraph": "17.0.4",
+    "com.unity.splines": "2.7.2"
+  },
+  "author": {
+    "name": "Jason Lodge",
+    "url": "jasonlodge.com"
+  }
+}

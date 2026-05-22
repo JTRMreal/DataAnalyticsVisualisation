@@ -1,0 +1,33 @@
+<sessionDatabase databaseId="cc19818fb74a4aeb9b3063bf0b183f9c" createdAtUtc="2026-04-27T10:33:00.8922391Z" lastUpdatedUtc="2026-04-27T10:40:15.4248991Z">
+  <session sessionId="DAV_Session_20260427_104001_da067ba9" createdAtUtc="2026-04-27T10:40:01.7760259Z" sceneName="SampleScene">
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260427_104001_da067ba9" timestampUtc="2026-04-27T10:40:05.9554437Z" timeSinceSessionStart="2.033397" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="0" y="0" z="0" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260427_104001_da067ba9" timestampUtc="2026-04-27T10:40:10.3166571Z" timeSinceSessionStart="6.39347" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="-0.82" y="0" z="1.72" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260427_104001_da067ba9" timestampUtc="2026-04-27T10:40:13.9819139Z" timeSinceSessionStart="10.06008" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="1.382" y="0" z="1.72" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+  </session>
+</sessionDatabase>

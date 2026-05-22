@@ -1,0 +1,95 @@
+<sessionDatabase databaseId="cc19818fb74a4aeb9b3063bf0b183f9c" createdAtUtc="2026-04-27T10:33:00.8922391Z" lastUpdatedUtc="2026-05-11T13:33:25.6556703Z">
+  <session sessionId="DAV_Session_20260511_133245_c8bd32d7" createdAtUtc="2026-05-11T13:32:45.9920690Z" sceneName="SampleScene">
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133245_c8bd32d7" timestampUtc="2026-05-11T13:32:51.0845273Z" timeSinceSessionStart="2.909478" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="0" y="0" z="0" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+  </session>
+  <session sessionId="DAV_Session_20260511_133258_a3907abf" createdAtUtc="2026-05-11T13:32:58.2538993Z" sceneName="SampleScene">
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133258_a3907abf" timestampUtc="2026-05-11T13:32:58.2538993Z" timeSinceSessionStart="0" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="0" y="0.577" z="-1.068" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133258_a3907abf" timestampUtc="2026-05-11T13:33:03.9835787Z" timeSinceSessionStart="5.728837" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="1.47" y="0.577" z="3.21" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133258_a3907abf" timestampUtc="2026-05-11T13:33:08.2945253Z" timeSinceSessionStart="10.04062" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="-3.682" y="0.577" z="3.375" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133258_a3907abf" timestampUtc="2026-05-11T13:33:12.8242379Z" timeSinceSessionStart="14.5695" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="-3.682" y="0.577" z="-3.17" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133258_a3907abf" timestampUtc="2026-05-11T13:33:16.9287498Z" timeSinceSessionStart="18.6748" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="-3.682" y="5" z="0.08" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133258_a3907abf" timestampUtc="2026-05-11T13:33:20.4322808Z" timeSinceSessionStart="22.17846" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="5.98" y="-0.3" z="0.08" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+    <event eventId="test_event" eventDisplayName="New Event" sessionId="DAV_Session_20260511_133258_a3907abf" timestampUtc="2026-05-11T13:33:21.5848248Z" timeSinceSessionStart="23.33074" sceneName="SampleScene" objectName="Cube" hasPosition="True">
+      <position x="5.98" y="-0.3" z="0.08" />
+      <variables>
+        <var name="testString" type="String" value="test" />
+        <var name="testInt" type="Int" value="2" />
+        <var name="testFloat" type="Float" value="2.5" />
+        <var name="testBool" type="Bool" value="True" />
+        <var name="testVector2" type="Vector2" x="1" y="2" />
+        <var name="testVector3" type="Vector3" x="1" y="2" z="3" />
+      </variables>
+    </event>
+  </session>
+  <session sessionId="DAV_Session_20260511_133323_5c369802" createdAtUtc="2026-05-11T13:33:23.5563270Z" sceneName="SampleScene" />
+</sessionDatabase>
